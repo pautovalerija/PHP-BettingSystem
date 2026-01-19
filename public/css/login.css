@@ -1,0 +1,35 @@
+body {
+font-family: Arial, sans-serif;
+background: #f4f6f8;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+form {
+background: #ffffff;
+padding: 20px;
+width: 280px;
+border-radius: 6px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+input {
+width: 100%;
+padding: 8px;
+margin-bottom: 10px;
+}
+
+button {
+width: 100%;
+padding: 8px;
+background: #2f80ed;
+border: none;
+color: white;
+cursor: pointer;
+}
+
+button {
+background: #256ad1;
+}

@@ -1,0 +1,39 @@
+body {
+font-family: Arial, sans-serif;
+background: #f4f6f8;
+padding: 30px;
+}
+
+h3 {
+margin-bottom: 20px;
+}
+
+form {
+background: #ffffff;
+padding: 20px;
+width: 300px;
+border-radius: 6px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+input, select {
+width: 100%;
+padding: 8px;
+margin-bottom: 10px;
+}
+
+button {
+padding: 8px;
+width: 100%;
+background: #27ae60;
+border: none;
+color: white;
+cursor: pointer;
+}
+
+a {
+display: inline-block;
+margin-top: 15px;
+text-decoration: none;
+color: #2f80ed;
+}

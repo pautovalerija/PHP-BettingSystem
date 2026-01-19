@@ -1,0 +1,31 @@
+body {
+font-family: Arial, sans-serif;
+background: #f4f6f8;
+padding: 30px;
+}
+
+h3 {
+margin-bottom: 20px;
+}
+
+.bet {
+background: #ffffff;
+padding: 10px;
+margin-bottom: 10px;
+border-radius: 4px;
+}
+
+button {
+padding: 5px 10px;
+background: #eb5757;
+border: none;
+color: white;
+cursor: pointer;
+}
+
+a {
+display: inline-block;
+margin-top: 20px;
+text-decoration: none;
+color: #2f80ed;
+}
